@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المشروع | Hydra Movie Analytics</title>
+    <!-- استيراد خط Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- ربط ملف التنسيقات CSS الأساسي لتوحيد التصميم -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- الجزء العلوي: شريط التنقل (Header / Navigation) -->
+    <header>
+        <nav>
+            <div class="logo">ذكرى العميري</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#projects">معرض الأعمال</a></li>
+                <li><a href="index.html#contact">تواصل معي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم تفاصيل المشروع -->
+    <section class="project-details" style="padding-top: 10rem; padding-bottom: 5rem; min-height: 80vh;">
+        <div
+            style="max-width: 900px; margin: 0 auto; background-color: var(--surface-color); padding: 3rem; border-radius: 16px; border: 1px solid var(--border-color); box-shadow: 0 10px 40px rgba(192, 132, 151, 0.08);">
+
+            <!-- زر العودة -->
+            <a href="index.html#projects" class="btn-outline"
+                style="margin-bottom: 2.5rem; display: inline-flex; align-items: center; gap: 0.5rem; border-radius: 50px; padding: 0.5rem 1.5rem;">
+                <span style="font-size: 1.2rem;">&rarr;</span> العودة للمشاريع
+            </a>
+
+            <h1 style="font-size: 2.8rem; margin-bottom: 1rem; color: var(--primary-color);">Hydra Movie Analytics
+                Dashboard</h1>
+            <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2.5rem;">مشروع تحليل بيانات أفلام
+                باستخدام <strong>Power BI</strong> لتحليل محتوى منصة Hydra Movies واستخراج أهم الرؤى من خلال لوحة
+                معلومات تفاعلية.</p>
+
+            <!-- صورة المشروع -->
+            <div style="display: flex; justify-content: center; margin-bottom: 3rem;">
+                <div
+                    style="width: 100%; max-width: 720px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); background-color: #F8EDF0;">
+                    <img src="hydra-dashboard.png" alt="Hydra Movie Analytics Dashboard"
+                        style="width: 100%; height: auto; display: block;">
+                </div>
+            </div>
+
+            <!-- أدوات المشروع -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-color); text-align: right;">الأدوات
+                المستخدمة</h2>
+            <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2.5rem; line-height: 1.8;">
+                Power BI | Power Query | DAX
+            </p>
+
+            <!-- خطوات العمل -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-color); text-align: right;">أهم خطوات
+                العمل</h2>
+            <ul
+                style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2.5rem; padding-right: 1.5rem; line-height: 2;">
+                <li>جمع البيانات واستيرادها من Kaggle إلى Power BI.</li>
+                <li>تنظيف البيانات وتجهيزها (حذف الأعمدة غير المهمة، معالجة القيم المفقودة، وتحويل أنواع البيانات).</li>
+                <li>بناء مقاييس تحليلية مثل متوسط التقييم وعدد الأفلام.</li>
+                <li>تصميم Dashboard تفاعلي للإجابة على أسئلة تحليلية محددة.</li>
+            </ul>
+
+            <!-- أهم النتائج -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-color); text-align: right;">أهم النتائج
+                (Key Insights)</h2>
+            <ul
+                style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2.5rem; padding-right: 1.5rem; line-height: 2;">
+                <li>نوع <strong>Action</strong> كان الأكثر انتشارًا على المنصة.</li>
+                <li>نوع <strong>Drama</strong> حقق أعلى متوسط تقييم بين الأنواع الأكثر انتشارًا.</li>
+                <li>عدد الأفلام شهد نموًا مستمرًا بين 2000 و2017، وكانت سنة 2017 الأعلى.</li>
+                <li><strong>Alper Caglar</strong> كان الأعلى تقييمًا ككاتب ومخرج.</li>
+            </ul>
+
+            <!-- التوصيات -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-color); text-align: right;">التوصيات
+            </h2>
+            <ul
+                style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 0; padding-right: 1.5rem; line-height: 2;">
+                <li>التركيز على الأنواع الأعلى تقييمًا مثل Drama.</li>
+                <li>دراسة أسباب انخفاض عدد الأفلام بعد 2017.</li>
+                <li>الاستفادة من توجهات المحتوى لتحسين قرارات الإنتاج.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | تم التصميم بحب.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي | Portfolio</title>
+    <!-- استيراد خط Cairo من Google Fonts لدعم اللغة العربية بشكل جميل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- ربط ملف التنسيقات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- الجزء العلوي: شريط التنقل (Header / Navigation) -->
+    <header>
+        <nav>
+            <div class="logo"> ذكرى العميري </div> <!-- يمكنك تغيير الاسم هنا -->
+
+            <!-- قائمة التنقل للهواتف (Pure CSS) -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#skills">المهارات</a></li>
+                <li><a href="#education">التعليم والدورات</a></li>
+                <li><a href="#projects">المشاريع</a></li>
+                <li><a href="#contact">تواصل معي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الأول: الرئيسية (Home / Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>مرحباً، أنا <span class="highlight">ذكرى العميري </span></h1>
+            <p>Data Analyst | Power BI Specialist</p>
+            <p>محللة بيانات متخصصة في استخراج الرؤى ودعم اتخاذ القرارات</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">شاهد أعمالي</a>
+                <a href="#contact" class="btn-outline">تواصل معي</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الثاني: من أنا (About Me) -->
+    <section id="about" class="about">
+        <h2>من أنا</h2>
+        <div class="about-content">
+            <p>أهلًا بك في موقعي الشخصي، أنا <strong>محللة بيانات</strong> شغوفة بتحويل الأرقام والبيانات المعقدة إلى
+                رؤى واضحة تدعم اتخاذ القرار.
+
+                أمتلك خبرة في <strong>تنظيف البيانات وتحليلها وتصميم لوحات المعلومات التفاعلية باستخدام Power
+                    BI</strong>، مع اهتمام بتحويل البيانات إلى قصص بصرية تساعد على فهم الأداء واكتشاف الفرص.
+
+                أسعى دائمًا إلى تطوير مهاراتي وتقديم حلول تحليلية فعّالة تساهم في خلق قيمة حقيقية من البيانات.</p>
+        </div>
+    </section>
+
+    <!-- القسم الثالث: المهارات (Skills) -->
+    <section id="skills" class="skills">
+        <h2>المهارات</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Power BI (Advanced)</h3>
+                <p>Dashboard Design, Interactive Reports, Data Visualization</p>
+            </div>
+            <div class="skill-card">
+                <h3>Data Analysis (Intermediate)</h3>
+                <p>Data Cleaning, Exploratory Data Analysis, Business Insights</p>
+            </div>
+            <div class="skill-card">
+                <h3>Power Query (Intermediate)</h3>
+                <p>Data Cleaning, Transformation, ETL</p>
+            </div>
+            <div class="skill-card">
+                <h3>DAX (Beginner–Intermediate)</h3>
+                <p>Measures, Calculated Columns, KPIs</p>
+            </div>
+            <div class="skill-card">
+                <h3>Data Modeling (Intermediate)</h3>
+                <p>Relationships, Star Schema, Data Modeling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الجديد: التعليم والدورات -->
+    <section id="education" class="education">
+        <h2>التعليم والدورات</h2>
+        <div class="timeline-container">
+            <!-- مسار التعليم الأكاديمي -->
+            <div class="timeline-column">
+                <h3 class="timeline-title">🎓 التعليم الأكاديمي</h3>
+                <div class="timeline-box">
+                    <div class="timeline-item">
+                        <h4>جامعة أم القرى</h4>
+                        <p>بكالوريوس علوم الحاسب (Bachelor of Computer Science)</p>
+                        <p>كلية الحاسبات</p>
+                    </div>
+                </div>
+            </div>
+            <!-- مسار الدورات والشهادات -->
+            <div class="timeline-column">
+                <h3 class="timeline-title">📜 الدورات والشهادات</h3>
+                <div class="timeline-box">
+                    <div class="timeline-item">
+                        <h4>شهادة إتمام معسكر تحليل البيانات – هاش بلس</h4>
+                        <div class="certificate-actions">
+                            <a href="certificate.html" class="btn-small">عرض الشهادة</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Power BI Professional Track – Satr Platform</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">شهادات Power BI 1 و
+                            2 و 3</p>
+                        <div class="certificate-actions">
+                            <a href="satr-power-bi-track.html" class="btn-small">عرض الشهادات</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الرابع: المشاريع (Projects / Portfolio) -->
+    <section id="projects" class="projects">
+        <h2>معرض الأعمال</h2>
+        <div class="projects-grid">
+            <!-- مشروع Hydra -->
+            <div class="project-card">
+                <div class="project-image" style="padding: 0; background-color: transparent;">
+                    <img src="hydra-dashboard.png" alt="Hydra Movie Analytics Dashboard"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-info">
+                    <h3>Hydra Movie Analytics</h3>
+                    <p>لوحة معلومات (Dashboard) تفاعلية لتحليل بيانات الأفلام، المخرجين، والتقييمات.</p>
+                    <a href="hydra-project.html" class="btn-small">عرض المشروع</a>
+                </div>
+            </div>
+
+            <!-- مشروع E-Commerce Sales Dashboard -->
+            <div class="project-card">
+                <div class="project-image" style="padding: 0; background-color: transparent;">
+                    <img src="Dashboard sales.png" alt="E-Commerce Sales Dashboard"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-info">
+                    <h3>E-Commerce Sales Dashboard</h3>
+                    <p>لوحة معلومات تفاعلية لتتبع أداء المبيعات، الفئات، والمنتجات في بيئة التجارة الإلكترونية.</p>
+                    <a href="powerbi-sales-dashboard.html" class="btn-small">عرض المشروع</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- القسم الخامس: التواصل (Contact) -->
+    <section id="contact" class="contact">
+        <h2>تواصل معي</h2>
+        <div class="contact-container contact-info-container">
+            <p class="contact-desc">يسعدني تواصلك معي لمناقشة فرص العمل .</p>
+
+            <div class="contact-item">
+                <span class="icon">📧</span>
+                <a href="mailto:athekra444@gmail.com">athekra444@gmail.com</a> <!-- ضعي إيميلك هنا -->
+            </div>
+            <div class="contact-item" onclick="showContactModal()">
+                <span class="icon">📱</span>
+                <span dir="ltr">+966 508 560 102</span> <!-- ضعي رقمك هنا -->
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Modal for contact options -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContactModal()">&times;</span>
+            <h3>اختر طريقة التواصل</h3>
+            <div class="modal-buttons">
+                <a href="https://wa.me/966508560102" class="btn" target="_blank">التواصل عبر واتساب</a>
+                <a href="tel:+966508560102" class="btn-outline">اتصال مباشر</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | تم التصميم بحب.</p>
+    </footer>
+
+    <script>
+        function showContactModal() {
+            document.getElementById('contactModal').style.display = 'block';
+        }
+
+        function closeContactModal() {
+            document.getElementById('contactModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function (event) {
+            var modal = document.getElementById('contactModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+
+</html>
